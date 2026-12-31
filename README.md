@@ -14,14 +14,20 @@ Browse and search fish, families, genera, baits, lures and rods, see maps of whe
 ## Table Of Contents (TOC)
 
 - [Installing](#installing)
+  - [What you need](#what-you-need)
+  - [The easy way: setup.sh](#the-easy-way-setupsh)
+  - [By hand](#by-hand)
 - [First run](#first-run)
 - [Using it](#using-it)
-- ["What fish is this?"](#what-fish-is-this-setting-up-an-api-key)
+- ["What fish is this?": setting up an API key](#what-fish-is-this-setting-up-an-api-key)
 - [Server options](#server-options)
 - [Updating and uninstalling](#updating-and-uninstalling)
 - [Troubleshooting](#troubleshooting)
 - [How it works](#how-it-works)
+  - [Safety and Security](#safety-and-security)
+- [Tests](#tests)
 - [License](#license)
+- [See Also](#see-also)
 
 ## Installing
 
