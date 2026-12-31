@@ -70,6 +70,26 @@ def shift_headings(md):
     return "\n".join(out) + "\n"
 
 
+def plain_images(md):
+    """README-style raw HTML images -> Markdown: `<p align="center">` /
+    `</p>` lines are dropped and `<img src="x" alt="y">` becomes ![y](x).
+    Raw HTML is otherwise not passed through (it shows as text), so this
+    keeps a centred logo at the end of a README from appearing as code."""
+    out = []
+    for line in md.splitlines():
+        if re.match(r"^\s*</?(p|div|center)( [^>]*)?>\s*$", line, re.I):
+            continue
+        def img(m):
+            tag = m.group(0)
+            src = re.search(r'src="([^"]+)"', tag)
+            alt = re.search(r'alt="([^"]*)"', tag)
+            return f"![{alt.group(1) if alt else ''}]({src.group(1)})" if src else ""
+        if re.match(r"^\s*<img\b[^>]*>\s*$", line, re.I):
+            line = line.strip()            # indented, it would read as a code block
+        out.append(re.sub(r"<img\b[^>]*>", img, line, flags=re.I))
+    return "\n".join(out) + "\n"
+
+
 def first_text(md):
     """The first plain paragraph, for the search index and page summaries."""
     for block in re.split(r"\n\s*\n", md):
@@ -84,6 +104,7 @@ class Page:
     def __init__(self, path, section, slug):
         text = path.read_text(encoding="utf-8")
         self.meta, body = front_matter(text)
+        body = plain_images(body)
         self.path, self.section, self.slug = path, section, slug
         title = self.meta.get("title", "")
         if title and self.meta.get("section"):                 # a man page
