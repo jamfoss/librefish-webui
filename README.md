@@ -15,8 +15,8 @@ Browse and search fish, families, genera, baits, lures and rods, see maps of whe
 
 - [Installing](#installing)
   - [What you need](#what-you-need)
-  - [The easy way: setup.sh](#the-easy-way-setupsh)
-  - [By hand](#by-hand)
+  - [Setup script](#setup-script)
+  - [Manually](#manually)
 - [First run](#first-run)
 - [Usage](#usage)
 - ["What fish is this?": setting up an API key](#what-fish-is-this-setting-up-an-api-key)
@@ -45,7 +45,7 @@ Browse and search fish, families, genera, baits, lures and rods, see maps of whe
 
 Tested on Linux (Fedora). Other Linux distributions and macOS should work with the same steps; Windows: prefer using WSL.
 
-### The easy way: setup.sh
+### Setup script
 
 ```bash
 git clone https://github.com/jamfoss/librefish-webui
@@ -79,7 +79,7 @@ At the end, it prints the exact command to start the web UI. Useful options (`./
 > [!TIP]
 > If `~/.local/bin` is not on your PATH yet, the script says so and shows the line to add to `~/.bashrc`. Until then, start the server with `--librefish ~/.local/bin/librefish`.
 
-### By hand
+### Manually
 
 1. **System packages.**
 
