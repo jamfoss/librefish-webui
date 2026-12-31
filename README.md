@@ -130,7 +130,7 @@ cd librefish-webui
 To save typing, set the database path once; the `librefish` command reads the same variable:
 
 ```bash
-export fish.db_PATH=~/fishing/fish.db
+export LIBREFISH_DB_PATH=~/fishing/fish.db
 .venv/bin/python server.py
 ```
 
@@ -167,7 +167,7 @@ man librefish                           # the full manual
 
 **From a phone.** `server.py --db FILE --bind 0.0.0.0`, then open `http://<this computer's address>:8000` on the phone (same network). Other devices can browse but not change anything unless you add `--lan-edits`.
 
-![Demo 3](examples/lure_page.png)
+![Demo 3](examples/lures_page.png)
 
 ## "What fish is this?": setting up an API key
 
@@ -210,7 +210,7 @@ server.py --db FILE --identify mock
 
 | Option | What it does |
 |---|---|
-| `--db FILE` | the database (default `$fish.db_PATH`) |
+| `--db FILE` | the database (default `$LIBREFISH_DB_PATH`) |
 | `--init` | create the database if it does not exist |
 | `--port N` | port (default 8000) |
 | `--bind ADDR` | listen address (default 127.0.0.1: this computer only) |
@@ -227,8 +227,7 @@ server.py --db FILE --identify mock
 
 **Uninstall:**
 ```bash
-make -C ~/.local/src/librefish-utils uninstall
-PREFIX=~/.local
+make -C ~/.local/src/librefish-utils uninstall PREFIX=~/.local
 ```
 
 **Or:**
