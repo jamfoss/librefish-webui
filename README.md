@@ -18,7 +18,7 @@ Browse and search fish, families, genera, baits, lures and rods, see maps of whe
   - [The easy way: setup.sh](#the-easy-way-setupsh)
   - [By hand](#by-hand)
 - [First run](#first-run)
-- [Using it](#using-it)
+- [Usage](#usage)
 - ["What fish is this?": setting up an API key](#what-fish-is-this-setting-up-an-api-key)
 - [Server options](#server-options)
 - [Updating and uninstalling](#updating-and-uninstalling)
@@ -139,7 +139,7 @@ export LIBREFISH_DB_PATH=~/fishing/fish.db
 
 ![Demo 2](examples/fish_page.png)
 
-## Using it
+## Usage
 
 **Browsing and searching.** The menu leads to every fish, family, bait, lure and rod. The search box matches plain words anywhere in a name, in any case (`bass`). A pattern with `*` or `?` matches whole names (`Lepomis*`), like `librefish search`.
   - Each fish page shows its sizes, habits, the baits, lures and rods that work for it, similar species and a map of where it lives. The units button switches between metric, imperial and both; the moon/sun button switches dark and light.
