@@ -1,0 +1,5 @@
+librefish.1.md	librefish-utils/docs/librefish.1.md
+librefish-yaml.1.md	librefish-utils/docs/librefish-yaml.1.md
+librefish-img.1.md	librefish-utils/docs/librefish-img.1.md
+README.md	librefish-utils/README.md
+CONTRIBUTING.md	librefish-utils/CONTRIBUTING.md

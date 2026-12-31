@@ -1,0 +1,13 @@
+# the generated pages and the build's image cache
+build/
+build.new/
+build.old/
+.cache/
+__pycache__/
+# the Python environment setup.sh makes
+.venv/
+# your databases never go in this repository
+*.db
+*.db-journal
+# daily "What fish is this?" counts
+fishid_counts.json*

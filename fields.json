@@ -1,0 +1,504 @@
+{
+ "fish": [
+  {
+   "key": "scientific_name",
+   "rule": "required; Genus species, e.g. Micropterus salmoides",
+   "hint": ""
+  },
+  {
+   "key": "common_name",
+   "rule": "required",
+   "hint": ""
+  },
+  {
+   "key": "description",
+   "rule": "",
+   "hint": "what it is (one line), where it lives, why anglers care"
+  },
+  {
+   "key": "identification",
+   "rule": "",
+   "hint": "body shape, then colors and markings, then how to tell it from look-alikes"
+  },
+  {
+   "key": "color",
+   "rule": "",
+   "hint": "main colors and patterns, then how they vary (young, water clarity, spawning)"
+  },
+  {
+   "key": "other_names",
+   "rule": "names as usually written (Title Case), comma-separated",
+   "hint": ""
+  },
+  {
+   "key": "habitat",
+   "rule": "",
+   "hint": "the kind of water, then the spots in it (cover, bottom, depth), then seasonal moves"
+  },
+  {
+   "key": "habitat_type",
+   "rule": "one of: reef, kelp_forest, riverine, estuary, open_ocean, lake, pond, wetland, mangrove",
+   "hint": ""
+  },
+  {
+   "key": "water_type",
+   "rule": "one of: marine, freshwater, brackish",
+   "hint": ""
+  },
+  {
+   "key": "migration",
+   "rule": "one of: anadromous, catadromous, amphidromous, potamodromous, oceanodromous, non_migratory",
+   "hint": ""
+  },
+  {
+   "key": "water_temp_min",
+   "rule": "degrees C, -5 to 50",
+   "hint": ""
+  },
+  {
+   "key": "water_temp_max",
+   "rule": "degrees C, -5 to 50",
+   "hint": ""
+  },
+  {
+   "key": "depth_min",
+   "rule": "meters",
+   "hint": ""
+  },
+  {
+   "key": "depth_max",
+   "rule": "meters",
+   "hint": ""
+  },
+  {
+   "key": "structure",
+   "rule": "lowercase text",
+   "hint": ""
+  },
+  {
+   "key": "activity",
+   "rule": "one of: diurnal, nocturnal, crepuscular, cathemeral, matutinal, vespertine",
+   "hint": ""
+  },
+  {
+   "key": "active_months",
+   "rule": "list of month numbers, e.g. [4, 5, 6]",
+   "hint": ""
+  },
+  {
+   "key": "behavior",
+   "rule": "",
+   "hint": "alone or in groups, active times, seasonal patterns, spawning"
+  },
+  {
+   "key": "speed_min",
+   "rule": "km/h, 0 to 150",
+   "hint": ""
+  },
+  {
+   "key": "speed_max",
+   "rule": "km/h, 0 to 150",
+   "hint": ""
+  },
+  {
+   "key": "social_structure",
+   "rule": "one of: solitary, shoaling, schooling, family_groups",
+   "hint": ""
+  },
+  {
+   "key": "hunting_strategy",
+   "rule": "one of: ambush, pursuit, stalking, grazing, filter_feeding, foraging",
+   "hint": ""
+  },
+  {
+   "key": "feeding",
+   "rule": "",
+   "hint": "what adults eat (and the young, if different), how it hunts, when it feeds"
+  },
+  {
+   "key": "feeding_zone",
+   "rule": "one of: benthic, demersal, benthopelagic, pelagic, surface",
+   "hint": ""
+  },
+  {
+   "key": "diet",
+   "rule": "one of: piscivore, invertivore, insectivore, planktivore, herbivore, detritivore, omnivore",
+   "hint": ""
+  },
+  {
+   "key": "catching",
+   "rule": "",
+   "hint": "season, then time of day, then where to look, then techniques and gear"
+  },
+  {
+   "key": "catchability",
+   "rule": "1 to 10",
+   "hint": ""
+  },
+  {
+   "key": "fight",
+   "rule": "1 to 10",
+   "hint": ""
+  },
+  {
+   "key": "caught_from_land",
+   "rule": "1 = yes, 0 = no",
+   "hint": ""
+  },
+  {
+   "key": "catching_techniques",
+   "rule": "lowercase text",
+   "hint": ""
+  },
+  {
+   "key": "other_gear",
+   "rule": "lowercase text",
+   "hint": ""
+  },
+  {
+   "key": "handling",
+   "rule": "",
+   "hint": "spines, teeth, slime; how to hold and release it safely"
+  },
+  {
+   "key": "danger",
+   "rule": "one of: harmless, injury, venomous, electric",
+   "hint": ""
+  },
+  {
+   "key": "edibility",
+   "rule": "",
+   "hint": "how it eats, then any cautions (bones, contaminants, advisories)"
+  },
+  {
+   "key": "edibility_status",
+   "rule": "one of: edible, edible_with_caution, not_recommended, inedible",
+   "hint": ""
+  },
+  {
+   "key": "size",
+   "rule": "",
+   "hint": "usual size, then what counts as big, then the record (in words)"
+  },
+  {
+   "key": "common_weight_min",
+   "rule": "kg, over 0, up to 25000",
+   "hint": ""
+  },
+  {
+   "key": "common_weight_max",
+   "rule": "kg, over 0, up to 25000",
+   "hint": ""
+  },
+  {
+   "key": "record_weight",
+   "rule": "kg, over 0, up to 25000",
+   "hint": ""
+  },
+  {
+   "key": "common_length_min",
+   "rule": "cm, over 0, up to 2500",
+   "hint": ""
+  },
+  {
+   "key": "common_length_max",
+   "rule": "cm, over 0, up to 2500",
+   "hint": ""
+  },
+  {
+   "key": "record_length",
+   "rule": "cm, over 0, up to 2500",
+   "hint": ""
+  },
+  {
+   "key": "lifespan",
+   "rule": "years, 1 to 1000",
+   "hint": ""
+  },
+  {
+   "key": "conservation",
+   "rule": "",
+   "hint": "status and threats in a sentence or two (no local rules)"
+  },
+  {
+   "key": "population_level",
+   "rule": "one of: LC, NT, VU, EN, CR, EW, EX, DD, NE",
+   "hint": ""
+  },
+  {
+   "key": "rarity",
+   "rule": "1 to 10",
+   "hint": ""
+  },
+  {
+   "key": "sources",
+   "rule": "one source per line: Publisher, title: link (see docs/SOURCES.md)",
+   "hint": ""
+  },
+  {
+   "key": "family",
+   "rule": "a name; created if new",
+   "hint": ""
+  },
+  {
+   "key": "genus",
+   "rule": "a name; created if new",
+   "hint": ""
+  },
+  {
+   "key": "baits",
+   "rule": "list of names (entries of that table)",
+   "hint": ""
+  },
+  {
+   "key": "lures",
+   "rule": "list of names (entries of that table)",
+   "hint": ""
+  },
+  {
+   "key": "rods",
+   "rule": "list of names (entries of that table)",
+   "hint": ""
+  },
+  {
+   "key": "similar_species",
+   "rule": "list of scientific names in this database",
+   "hint": ""
+  },
+  {
+   "key": "geo",
+   "rule": "list of {latitude, longitude, radius_meters, label, country}",
+   "hint": ""
+  },
+  {
+   "key": "thumbnail",
+   "rule": "image file path (PNG, JPEG or WebP)",
+   "hint": ""
+  },
+  {
+   "key": "primary_photo",
+   "rule": "image file path (PNG, JPEG or WebP)",
+   "hint": ""
+  },
+  {
+   "key": "photos",
+   "rule": "list of image paths, or {file, caption}",
+   "hint": ""
+  }
+ ],
+ "bait": [
+  {
+   "key": "name",
+   "rule": "required; unique, not only digits",
+   "hint": ""
+  },
+  {
+   "key": "bait_type",
+   "rule": "one of: live, dead, cut, prepared, plant",
+   "hint": ""
+  },
+  {
+   "key": "description",
+   "rule": "",
+   "hint": "what it is (one line), then what it is used for or how it works"
+  },
+  {
+   "key": "thumbnail",
+   "rule": "image file path (PNG, JPEG or WebP)",
+   "hint": ""
+  },
+  {
+   "key": "primary_photo",
+   "rule": "image file path (PNG, JPEG or WebP)",
+   "hint": ""
+  },
+  {
+   "key": "photos",
+   "rule": "list of image paths, or {file, caption}",
+   "hint": ""
+  }
+ ],
+ "lure": [
+  {
+   "key": "name",
+   "rule": "required; unique, not only digits",
+   "hint": ""
+  },
+  {
+   "key": "lure_type",
+   "rule": "one of: crankbait, jerkbait, spinnerbait, buzzbait, spinner, spoon, jig, soft_plastic, swimbait, topwater, blade_bait, fly, other",
+   "hint": ""
+  },
+  {
+   "key": "weight_min",
+   "rule": "grams",
+   "hint": ""
+  },
+  {
+   "key": "weight_max",
+   "rule": "grams",
+   "hint": ""
+  },
+  {
+   "key": "running_depth_min",
+   "rule": "meters",
+   "hint": ""
+  },
+  {
+   "key": "running_depth_max",
+   "rule": "meters",
+   "hint": ""
+  },
+  {
+   "key": "description",
+   "rule": "",
+   "hint": "what it is (one line), then what it is used for or how it works"
+  },
+  {
+   "key": "thumbnail",
+   "rule": "image file path (PNG, JPEG or WebP)",
+   "hint": ""
+  },
+  {
+   "key": "primary_photo",
+   "rule": "image file path (PNG, JPEG or WebP)",
+   "hint": ""
+  },
+  {
+   "key": "photos",
+   "rule": "list of image paths, or {file, caption}",
+   "hint": ""
+  }
+ ],
+ "rod": [
+  {
+   "key": "name",
+   "rule": "required; unique, not only digits",
+   "hint": ""
+  },
+  {
+   "key": "reel_type",
+   "rule": "one of: spinning, baitcasting, spincast, conventional, fly, none",
+   "hint": ""
+  },
+  {
+   "key": "technique",
+   "rule": "lowercase text",
+   "hint": ""
+  },
+  {
+   "key": "rod_length_min",
+   "rule": "cm",
+   "hint": ""
+  },
+  {
+   "key": "rod_length_max",
+   "rule": "cm",
+   "hint": ""
+  },
+  {
+   "key": "lure_weight_min",
+   "rule": "grams",
+   "hint": ""
+  },
+  {
+   "key": "lure_weight_max",
+   "rule": "grams",
+   "hint": ""
+  },
+  {
+   "key": "line_type",
+   "rule": "one of: monofilament, fluorocarbon, braid, fly_line",
+   "hint": ""
+  },
+  {
+   "key": "line_test_min",
+   "rule": "kg",
+   "hint": ""
+  },
+  {
+   "key": "line_test_max",
+   "rule": "kg",
+   "hint": ""
+  },
+  {
+   "key": "fly_line_weight_min",
+   "rule": "1 to 15",
+   "hint": ""
+  },
+  {
+   "key": "fly_line_weight_max",
+   "rule": "1 to 15",
+   "hint": ""
+  },
+  {
+   "key": "leader_type",
+   "rule": "one of: monofilament, fluorocarbon, wire",
+   "hint": ""
+  },
+  {
+   "key": "leader_test",
+   "rule": "kg",
+   "hint": ""
+  },
+  {
+   "key": "hook_type",
+   "rule": "one of: j, circle, octopus, treble, aberdeen, worm, jig, other",
+   "hint": ""
+  },
+  {
+   "key": "hook_size_min",
+   "rule": "one of: 32, 30, 28, 26, 24, 22, 20, 18, 16, 14, 12, 10, 8, 6, 4, 2, 1, 1/0, 2/0, 3/0, 4/0, 5/0, 6/0, 7/0, 8/0, 9/0, 10/0, 11/0, 12/0, 13/0, 14/0, 15/0, 16/0, 17/0, 18/0, 19/0, 20/0",
+   "hint": ""
+  },
+  {
+   "key": "hook_size_max",
+   "rule": "one of: 32, 30, 28, 26, 24, 22, 20, 18, 16, 14, 12, 10, 8, 6, 4, 2, 1, 1/0, 2/0, 3/0, 4/0, 5/0, 6/0, 7/0, 8/0, 9/0, 10/0, 11/0, 12/0, 13/0, 14/0, 15/0, 16/0, 17/0, 18/0, 19/0, 20/0",
+   "hint": ""
+  },
+  {
+   "key": "description",
+   "rule": "",
+   "hint": "what it is (one line), then what it is used for or how it works"
+  },
+  {
+   "key": "thumbnail",
+   "rule": "image file path (PNG, JPEG or WebP)",
+   "hint": ""
+  },
+  {
+   "key": "primary_photo",
+   "rule": "image file path (PNG, JPEG or WebP)",
+   "hint": ""
+  },
+  {
+   "key": "photos",
+   "rule": "list of image paths, or {file, caption}",
+   "hint": ""
+  }
+ ],
+ "family": [
+  {
+   "key": "name",
+   "rule": "required; unique, not only digits",
+   "hint": ""
+  },
+  {
+   "key": "description",
+   "rule": "",
+   "hint": "what it is (one line), then what it is used for or how it works"
+  }
+ ],
+ "genus": [
+  {
+   "key": "name",
+   "rule": "required; unique, not only digits",
+   "hint": ""
+  },
+  {
+   "key": "description",
+   "rule": "",
+   "hint": "what it is (one line), then what it is used for or how it works"
+  }
+ ]
+}

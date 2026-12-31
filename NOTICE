@@ -1,0 +1,28 @@
+librefish-webui
+Copyright 2026 Jacob A. Marino (JX), jamfoss.com
+
+This product includes software developed by Jacob A. Marino (JX) for the
+LibreFish project (https://github.com/jamfoss/librefish-webui).
+
+Branding and artwork
+--------------------
+The LibreFish name as a logo, the LibreFish titles (the wide and the
+stacked title) and the LibreFish fish logo, in static/brand/ and in any
+other form, are assets of the LibreFish project (https://librefish.org)
+and are owned by it. They are NOT licensed under the Apache License,
+Version 2.0, and no rights to use them are granted by this repository's
+license.
+
+The Apache License, Version 2.0 covers only the code and the functional
+components of this repository: the Python programs, scripts, stylesheets,
+JavaScript, templates and documentation text. It does not cover any
+branding or artwork.
+
+If you redistribute or modify this software, remove or replace the files
+in static/brand/ (the pages fall back to a plain text title and a simple
+placeholder mark when they are missing), unless the LibreFish project has
+given you permission to use them.
+
+Third-party components keep their own licenses: Leaflet (BSD-2-Clause,
+static/vendor/leaflet/LICENSE). Map tiles are (c) OpenStreetMap
+contributors.
